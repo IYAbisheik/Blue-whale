@@ -1,0 +1,1 @@
+export const bgImg = "https://outer-cyan-sjyljau6dj.edgeone.app/RouterApp%27s%20bg.jpg"
